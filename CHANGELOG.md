@@ -2,7 +2,7 @@
 
 ## 2.3.3
 
-- Updated for patch 12.1.7. The addon no longer shows as out of date.
+- Updated for patch 12.1.7.
 
 ## 2.3.2
 
@@ -12,7 +12,6 @@
 
 ## 2.3.1
 
-- Updated for patch 12.1.5. The addon no longer shows as out of date.
 - The options window now uses Simple Loot Council's current colours, with a
   single orange accent for everything that is on, ticked or selected.
 - The URW Gothic font is now included with the addon. 2.3.0 fell back to the
@@ -42,7 +41,7 @@
 
 ## 2.2.1
 
-- Updated for patch 12.1.0. The addon no longer shows as out of date.
+- Updated for patch 12.1.0.
 - Fixed `/cqo` used during combat never opening the options window once combat
   ended.
 
