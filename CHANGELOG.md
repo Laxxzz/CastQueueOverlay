@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.3
+
+- Updated for patch 12.1.7. The addon no longer shows as out of date.
+
 ## 2.3.2
 
 - Added an addon compartment entry: click it to open the options window (it
